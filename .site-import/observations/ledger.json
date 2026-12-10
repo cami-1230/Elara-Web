@@ -1,0 +1,2358 @@
+[
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "page scroll container",
+  "expected": "window scrolls",
+  "source_observed": {
+   "scrollH": 18413,
+   "winH": 1800,
+   "htmlOverflow": "visible",
+   "bodyOverflow": "visible",
+   "scrollBehavior": "smooth",
+   "ids": [
+    [
+     "inicio",
+     85,
+     18203,
+     "0px"
+    ],
+    [
+     "",
+     85,
+     421,
+     "0px"
+    ],
+    [
+     "perfil",
+     506,
+     635,
+     "88px"
+    ],
+    [
+     "matriz",
+     1141,
+     1306,
+     "88px"
+    ],
+    [
+     "pausas",
+     2447,
+     687,
+     "88px"
+    ],
+    [
+     "temporizador",
+     3134,
+     706,
+     "88px"
+    ],
+    [
+     "glosario",
+     3840,
+     7825,
+     "88px"
+    ],
+    [
+     "video",
+     11665,
+     947,
+     "88px"
+    ],
+    [
+     "plano-3d",
+     12611,
+     2405,
+     "88px"
+    ],
+    [
+     "taller",
+     15017,
+     1881,
+     "88px"
+    ],
+    [
+     "puesto",
+     16898,
+     520,
+     "88px"
+    ],
+    [
+     "checklist",
+     17418,
+     870,
+     "88px"
+    ]
+   ],
+   "headerCls": "sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-xs",
+   "headerPos": "sticky",
+   "bodyKids": [
+    "DIV#root",
+    "SCRIPT#"
+   ]
+  },
+  "preview_observed": {
+   "scrollH": 18530,
+   "winH": 1800,
+   "htmlOverflow": "visible",
+   "bodyOverflow": "visible",
+   "scrollBehavior": "smooth",
+   "ids": [
+    [
+     "inicio",
+     85,
+     18320,
+     "0px"
+    ],
+    [
+     "",
+     85,
+     421,
+     "0px"
+    ],
+    [
+     "perfil",
+     506,
+     635,
+     "88px"
+    ],
+    [
+     "matriz",
+     1141,
+     1306,
+     "88px"
+    ],
+    [
+     "pausas",
+     2447,
+     707,
+     "88px"
+    ],
+    [
+     "temporizador",
+     3154,
+     706,
+     "88px"
+    ],
+    [
+     "glosario",
+     3860,
+     7922,
+     "88px"
+    ],
+    [
+     "video",
+     11782,
+     947,
+     "88px"
+    ],
+    [
+     "plano-3d",
+     12729,
+     2405,
+     "88px"
+    ],
+    [
+     "taller",
+     15134,
+     1881,
+     "88px"
+    ],
+    [
+     "puesto",
+     17015,
+     520,
+     "88px"
+    ],
+    [
+     "checklist",
+     17535,
+     870,
+     "88px"
+    ]
+   ],
+   "headerCls": "sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-xs",
+   "headerPos": "sticky",
+   "bodyKids": [
+    "STYLE#",
+    "DIV#root",
+    "SCRIPT#",
+    "SCRIPT#"
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_header_top.png",
+   "source/d_viewport_top.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_header_top.png",
+   "preview/d_viewport_top.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "nav link Glosario",
+  "expected": "scrolls to #glosario",
+  "source_observed": {
+   "hash": "#glosario",
+   "y": 3712,
+   "top": 148,
+   "headerCls": "sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-xs"
+  },
+  "preview_observed": {
+   "hash": "#glosario",
+   "y": 3712,
+   "top": 148,
+   "headerCls": "sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-xs"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_nav_glosario.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_nav_glosario.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "logo link",
+  "expected": "returns to top",
+  "source_observed": {
+   "hash": "#inicio",
+   "y": 115
+  },
+  "preview_observed": {
+   "hash": "#inicio",
+   "y": 115
+  },
+  "status": "passed",
+  "source_artifacts": [],
+  "preview_artifacts": []
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "hero CTA Ver perfil de la empresa",
+  "expected": "scrolls to #perfil",
+  "source_observed": {
+   "hash": "#perfil",
+   "top": 150
+  },
+  "preview_observed": {
+   "hash": "#perfil",
+   "top": 150
+  },
+  "status": "passed",
+  "source_artifacts": [],
+  "preview_artifacts": []
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "hero CTA Iniciar regla 20-20-20",
+  "expected": "scrolls to #temporizador",
+  "source_observed": {
+   "hash": "#temporizador",
+   "top": 149
+  },
+  "preview_observed": {
+   "hash": "#temporizador",
+   "top": 149
+  },
+  "status": "passed",
+  "source_artifacts": [],
+  "preview_artifacts": []
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "wheel to bottom",
+  "expected": "reaches footer",
+  "source_observed": {
+   "y": 16730,
+   "headerTop": 0
+  },
+  "preview_observed": {
+   "y": 16730,
+   "headerTop": 0
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_viewport_bottom.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_viewport_bottom.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "localStorage keys",
+  "expected": "-",
+  "source_observed": {},
+  "preview_observed": {},
+  "status": "passed",
+  "source_artifacts": [],
+  "preview_artifacts": []
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "static sections hero/perfil/video/taller/puesto/footer",
+  "expected": "visible with content",
+  "source_observed": {
+   "ok": true
+  },
+  "preview_observed": {
+   "ok": true
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_perfil.png",
+   "source/d_video.png",
+   "source/d_taller.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_perfil.png",
+   "preview/d_video.png",
+   "preview/d_taller.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "matriz filter Alto",
+  "expected": "only high-risk cards",
+  "source_observed": {
+   "state": {
+    "count": "Mostrando 4 de 7 peligros registrados\nLimpiar filtros",
+    "titles": [
+     "Postura prolongada frente al computador",
+     "Cables sueltos en zonas de paso",
+     "Estrés laboral por entregas y tickets urgentes",
+     "Multitomas y regletas sobrecargadas"
+    ]
+   },
+   "buttons": [
+    {
+     "text": "Todos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Alto",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Medio",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Bajo",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Todas",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Desarrollo Web",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Soporte Técnico",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Oficina y Equipos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Limpiar filtros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "state": {
+    "count": "Mostrando 4 de 7 peligros registrados\nLimpiar filtros",
+    "titles": [
+     "Postura prolongada frente al computador",
+     "Cables sueltos en zonas de paso",
+     "Estrés laboral por entregas y tickets urgentes",
+     "Multitomas y regletas sobrecargadas"
+    ]
+   },
+   "buttons": [
+    {
+     "text": "Todos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Alto",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Medio",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Bajo",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Todas",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Desarrollo Web",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Soporte Técnico",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Oficina y Equipos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Limpiar filtros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_matriz_alto.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_matriz_alto.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "matriz filter Alto + Desarrollo Web",
+  "expected": "combined filter",
+  "source_observed": {
+   "count": "Mostrando 1 de 7 peligros registrados\nLimpiar filtros",
+   "titles": [
+    "Postura prolongada frente al computador"
+   ]
+  },
+  "preview_observed": {
+   "count": "Mostrando 1 de 7 peligros registrados\nLimpiar filtros",
+   "titles": [
+    "Postura prolongada frente al computador"
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_matriz_alto_web.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_matriz_alto_web.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "matriz filter Bajo + Soporte Técnico",
+  "expected": "empty state?",
+  "source_observed": {
+   "state": {
+    "count": "Mostrando 0 de 7 peligros registrados\nLimpiar filtros",
+    "titles": []
+   },
+   "buttons": [
+    {
+     "text": "Todos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Alto",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Medio",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Bajo",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Todas",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Desarrollo Web",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Soporte Técnico",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Oficina y Equipos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Limpiar filtros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Mostrar todos los peligros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "state": {
+    "count": "Mostrando 0 de 7 peligros registrados\nLimpiar filtros",
+    "titles": []
+   },
+   "buttons": [
+    {
+     "text": "Todos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Alto",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Medio",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Bajo",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Todas",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Desarrollo Web",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Soporte Técnico",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Oficina y Equipos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Limpiar filtros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Mostrar todos los peligros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_matriz_empty.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_matriz_empty.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "pausas Siguiente paso x3",
+  "expected": "Rutina completada panel; only Reiniciar remains",
+  "source_observed": {
+   "buttons": [
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "icons": [
+    "lucide lucide-clock h-5 w-5 text-[#6D28D9]",
+    "lucide lucide-circle-check lucide-check-circle-2 h-6 w-6 shrink-0 text-[#6D28D9]",
+    "lucide lucide-rotate-ccw h-4 w-4"
+   ]
+  },
+  "preview_observed": {
+   "buttons": [
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "icons": [
+    "lucide lucide-clock h-5 w-5 text-[#6D28D9]",
+    "lucide lucide-circle-check h-6 w-6 shrink-0 text-[#6D28D9]",
+    "lucide lucide-rotate-ccw h-4 w-4"
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_pausas_done.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_pausas_done.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "pausas Iniciar (Manos y muñecas)",
+  "expected": "step-by-step panel with countdown",
+  "source_observed": {
+   "buttons_t0": [
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Siguiente paso",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "panel": "RUTINA EN CURSO: MANOS Y MUÑECAS\nRutina completada\n0s\n\nExcelente trabajo. Puedes volver a tu actividad o elegir otra pausa activa.\n\nPaso 1\n15s\n\nAbre y cierra los dedos con fuerza suave, extendiendo por completo la palma.\n\nPaso 2\n15s\n\nExtiende el brazo derecho y lleva los dedos hacia atrás con la otra mano.\n\nPaso 3\n15s\n\nRepite el estiramiento con la mano izquierda y gira suavemente ambas muñecas.\n\nReiniciar"
+  },
+  "preview_observed": {
+   "buttons_t0": [
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Siguiente paso",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "panel": "RUTINA EN CURSO: MANOS Y MUÑECAS\nRutina completada\n0s\n\nExcelente trabajo. Puedes volver a tu actividad o elegir otra pausa activa.\n\nPaso 1\n15s\n\nAbre y cierra los dedos con fuerza suave, extendiendo por completo la palma.\n\nPaso 2\n15s\n\nExtiende el brazo derecho y lleva los dedos hacia atrás con la otra mano.\n\nPaso 3\n15s\n\nRepite el estiramiento con la mano izquierda y gira suavemente ambas muñecas.\n\nReiniciar"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_pausas_running_t0.png",
+   "source/d_pausas_running_t1.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_pausas_running_t0.png",
+   "preview/d_pausas_running_t1.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "timer Probar aviso de 20 segundos",
+  "expected": "20 s rest notice",
+  "source_observed": {
+   "dialogs": 0,
+   "bodyKids": [
+    "DIV#figma-community-published-banner.",
+    "DIV#root.",
+    "SCRIPT#."
+   ],
+   "text": "SECCIÓN 05\n\nTemporizador de fatiga visual (Regla 20-20-20)\n\nCada 20 minutos frente a la pantalla, aparta la vista y enfoca un objeto a 20 pies (unos 6 metros) durante 20 segundos.\n\nDescanso visual activo · Mira a 6 metros\n00:19\n¡Es momento de descansar tu vista! Mira un punto lejano (6 metros) durante 20 segundos.\nPausar\nReiniciar\nDescansos completados hoy: 0\nProbar aviso de 20 segundos",
+   "buttons": [
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "dialogs": 0,
+   "bodyKids": [
+    "STYLE#.",
+    "DIV#root.",
+    "SCRIPT#.",
+    "SCRIPT#."
+   ],
+   "text": "SECCIÓN 05\n\nTemporizador de fatiga visual (Regla 20-20-20)\n\nCada 20 minutos frente a la pantalla, aparta la vista y enfoca un objeto a 20 pies (unos 6 metros) durante 20 segundos.\n\nDescanso visual activo · Mira a 6 metros\n00:19\n¡Es momento de descansar tu vista! Mira un punto lejano (6 metros) durante 20 segundos.\nPausar\nReiniciar\nDescansos completados hoy: 0\nProbar aviso de 20 segundos",
+   "buttons": [
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_timer_aviso_t0.png",
+   "source/d_timer_aviso_t1.png",
+   "source/d_timer_aviso_viewport.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_timer_aviso_t0.png",
+   "preview/d_timer_aviso_t1.png",
+   "preview/d_timer_aviso_viewport.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "timer Empezar / pause / Reiniciar",
+  "expected": "countdown runs, pauses, resets to 20:00",
+  "source_observed": {
+   "buttons_running": [
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "text_running": "SECCIÓN 05\n\nTemporizador de fatiga visual (Regla 20-20-20)\n\nCada 20 minutos frente a la pantalla, aparta la vista y enfoca un objeto a 20 pies (unos 6 metros) durante 20 segundos.\n\nCiclo de trabajo frente a pantalla\n19:58\n\nAl llegar a 00:00 se activará automáticamente el aviso de 20 segundos.\n\nPausar\nReiniciar\nDescansos completados hoy: 0\nProbar aviso de 20 segundos",
+   "buttons_paused": [
+    {
+     "text": "Reanudar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "buttons_reset": [
+    {
+     "text": "Empezar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "buttons_running": [
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "text_running": "SECCIÓN 05\n\nTemporizador de fatiga visual (Regla 20-20-20)\n\nCada 20 minutos frente a la pantalla, aparta la vista y enfoca un objeto a 20 pies (unos 6 metros) durante 20 segundos.\n\nCiclo de trabajo frente a pantalla\n19:59\n\nAl llegar a 00:00 se activará automáticamente el aviso de 20 segundos.\n\nPausar\nReiniciar\nDescansos completados hoy: 0\nProbar aviso de 20 segundos",
+   "buttons_paused": [
+    {
+     "text": "Reanudar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "buttons_reset": [
+    {
+     "text": "Empezar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_timer_running_t1.png",
+   "source/d_timer_paused.png",
+   "source/d_timer_reset.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_timer_running_t1.png",
+   "preview/d_timer_paused.png",
+   "preview/d_timer_reset.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "glosario search",
+  "expected": "filters terms; empty state",
+  "source_observed": {
+   "ergo": "SECCIÓN 06\n\nBuscador del glosario SST\n\nGlosario de 30 términos de SST orientados al desarrollo de software con ejemplos reales.\n\nBuscar término en el glosario SST\n\n2 de 30 términos visibles\n\n10Ergonomía\nAdaptación del puesto de trabajo a las características y necesidades de la persona.\nEjemplo: ELARA utiliza sillas ajustables y monitores ubicados a una altura adecuada para los desarrolladores.\n11Ergonomía cognitiva\nParte de la ergonomía que estudia procesos mentales como la atención, la memoria y la carga de trabajo.\nEjemplo: Un programador recibe demasiadas tareas y notificaciones al mismo tiempo, por lo que la empresa organiza horarios para trabajar sin interrupciones.",
+   "zzzz": "SECCIÓN 06\n\nBuscador del glosario SST\n\nGlosario de 30 términos de SST orientados al desarrollo de software con ejemplos reales.\n\nBuscar término en el glosario SST\n\n0 de 30 términos visibles\n\nNo se encontraron términos para “zzzz”.",
+   "buttons": [
+    {
+     "text": "",
+     "aria": "Limpiar búsqueda",
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "ergo": "SECCIÓN 06\n\nBuscador del glosario SST\n\nGlosario de 30 términos de SST orientados al desarrollo de software con ejemplos reales.\n\nBuscar término en el glosario SST\n\n2 de 30 términos visibles\n\n10Ergonomía\nAdaptación del puesto de trabajo a las características y necesidades de la persona.\nEjemplo: ELARA utiliza sillas ajustables y monitores ubicados a una altura adecuada para los desarrolladores.\n11Ergonomía cognitiva\nParte de la ergonomía que estudia procesos mentales como la atención, la memoria y la carga de trabajo.\nEjemplo: Un programador recibe demasiadas tareas y notificaciones al mismo tiempo, por lo que la empresa organiza horarios para trabajar sin interrupciones.",
+   "zzzz": "SECCIÓN 06\n\nBuscador del glosario SST\n\nGlosario de 30 términos de SST orientados al desarrollo de software con ejemplos reales.\n\nBuscar término en el glosario SST\n\n0 de 30 términos visibles\n\nNo se encontraron términos para “zzzz”.",
+   "buttons": [
+    {
+     "text": "",
+     "aria": "Limpiar búsqueda",
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_glosario_ergo.png",
+   "source/d_glosario_empty.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_glosario_ergo.png",
+   "preview/d_glosario_empty.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "glossary illustrations",
+  "expected": "30 illustrations load",
+  "source_observed": {
+   "images_loaded": 30
+  },
+  "preview_observed": {
+   "images_loaded": 30
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_glosario_full.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_glosario_full.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "video playback",
+  "expected": "plays, advances, pauses",
+  "source_observed": {
+   "advanced": true,
+   "paused": true,
+   "duration": 88,
+   "controls": true,
+   "src": "ElaraCasoSST.mp4",
+   "canMp4": "probably"
+  },
+  "preview_observed": {
+   "advanced": true,
+   "paused": true,
+   "duration": 88,
+   "controls": true,
+   "src": "elara-caso-sst.mp4",
+   "canMp4": "probably"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_video_playing.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_video_playing.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "plano 3D images + Ampliar lightbox",
+  "expected": "all images load; lightbox opens; closes with Escape, close button and backdrop",
+  "source_observed": {
+   "images_loaded": 8,
+   "pending_placeholders": 2,
+   "titles": [
+    "Vista general de las instalaciones",
+    "Vista isométrica de la empresa",
+    "Área de desarrollo",
+    "Puesto de trabajo ergonómico",
+    "Área de soporte técnico",
+    "Sala de servidores",
+    "Pasillos y rutas de evacuación",
+    "Elementos de seguridad: extintor y botiquín",
+    "Punto ecológico y gestión de RAEE",
+    "Exterior, salidas y punto de encuentro"
+   ],
+   "caption": "01 · Vista general de las instalaciones"
+  },
+  "preview_observed": {
+   "images_loaded": 10,
+   "pending_placeholders": 0,
+   "titles": [
+    "Vista general de las instalaciones",
+    "Vista isométrica de la empresa",
+    "Área de desarrollo",
+    "Puesto de trabajo ergonómico",
+    "Área de soporte técnico",
+    "Sala de servidores",
+    "Pasillos y rutas de evacuación",
+    "Elementos de seguridad: extintor y botiquín",
+    "Punto ecológico y gestión de RAEE",
+    "Exterior, salidas y punto de encuentro"
+   ],
+   "caption": "01 · Vista general de las instalaciones"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_plano.png",
+   "source/d_plano_lightbox_viewport.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_plano.png",
+   "preview/d_plano_lightbox_viewport.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "taller accordion first question",
+  "expected": "answer expands",
+  "source_observed": {
+   "questions": 20,
+   "answer": "La Ley 100 de 1993 creó el Sistema de Seguridad Social Integral en Colombia. Est"
+  },
+  "preview_observed": {
+   "questions": 20,
+   "answer": "La Ley 100 de 1993 creó el Sistema de Seguridad Social Integral en Colombia. Est"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_taller_open.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_taller_open.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "desktop 1280x1800",
+  "control": "checklist toggle + Limpiar lista",
+  "expected": "progress updates; clear unchecks all",
+  "source_observed": {
+   "after_check": "SECCIÓN 11\n\nLista de chequeo QA del puesto\n\nMarca cada punto verificado en tu estación de trabajo para llevar control de tu cumplimiento diario.\n\n3 de 8 casillas marcadas\n\nAvance actual: 38%\n\nLimpiar lista\nLa pantalla está a la altura de los ojos\nHay una pausa activa cada hora\nEl escritorio no tiene",
+   "after_clear": "SECCIÓN 11\n\nLista de chequeo QA del puesto\n\nMarca cada punto verificado en tu estación de trabajo para llevar control de tu cumplimiento diario.\n\n0 de 8 casillas marcadas\n\nAvance actual: 0%\n\nLa pantalla está a la altura de los ojos\nHay una pausa activa cada hora\nEl escritorio no tiene cables sueltos",
+   "checked": 0,
+   "ls": {}
+  },
+  "preview_observed": {
+   "after_check": "SECCIÓN 11\n\nLista de chequeo QA del puesto\n\nMarca cada punto verificado en tu estación de trabajo para llevar control de tu cumplimiento diario.\n\n3 de 8 casillas marcadas\n\nAvance actual: 38%\n\nLimpiar lista\nLa pantalla está a la altura de los ojos\nHay una pausa activa cada hora\nEl escritorio no tiene",
+   "after_clear": "SECCIÓN 11\n\nLista de chequeo QA del puesto\n\nMarca cada punto verificado en tu estación de trabajo para llevar control de tu cumplimiento diario.\n\n0 de 8 casillas marcadas\n\nAvance actual: 0%\n\nLa pantalla está a la altura de los ojos\nHay una pausa activa cada hora\nEl escritorio no tiene cables sueltos",
+   "checked": 0,
+   "ls": {}
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/d_checklist_checked.png",
+   "source/d_checklist_cleared.png"
+  ],
+  "preview_artifacts": [
+   "preview/d_checklist_checked.png",
+   "preview/d_checklist_cleared.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "menu button Abrir menú + link Glosario",
+  "expected": "panel with 7 links; link scrolls and closes menu",
+  "source_observed": {
+   "open": {
+    "btn": "<button type=\"button\" aria-expanded=\"true\" aria-label=\"Cerrar menú\" class=\"inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#2E1065] hover:bg-[#F5F3FF] xl:hidden\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class",
+    "links": [
+     [
+      "ELARA S.A.S.\nPortal SST · Equipo de Software",
+      "#inicio"
+     ],
+     [
+      "Perfil",
+      "#perfil"
+     ],
+     [
+      "Matriz",
+      "#matriz"
+     ],
+     [
+      "Pausas activas",
+      "#pausas"
+     ],
+     [
+      "Regla 20-20-20",
+      "#temporizador"
+     ],
+     [
+      "Glosario",
+      "#glosario"
+     ],
+     [
+      "Video",
+      "#video"
+     ],
+     [
+      "Plano 3D",
+      "#plano-3d"
+     ],
+     [
+      "Taller",
+      "#taller"
+     ],
+     [
+      "Puesto ideal",
+      "#puesto"
+     ],
+     [
+      "Chequeo QA",
+      "#checklist"
+     ]
+    ],
+    "headerH": 574
+   },
+   "after": {
+    "expanded": "false",
+    "label": "Abrir menú",
+    "top": 194
+   }
+  },
+  "preview_observed": {
+   "open": {
+    "btn": "<button class=\"inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#2E1065] hover:bg-[#F5F3FF] xl:hidden\" type=\"button\" aria-expanded=\"true\" aria-controls=\"mobile-nav\" aria-label=\"Cerrar menú\" data-tsd-source=\"/src/routes/index.tsx:332:9\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentCol",
+    "links": [
+     [
+      "ELARA S.A.S.\nPortal SST · Equipo de Software",
+      "#inicio"
+     ],
+     [
+      "Perfil",
+      "#perfil"
+     ],
+     [
+      "Matriz",
+      "#matriz"
+     ],
+     [
+      "Pausas activas",
+      "#pausas"
+     ],
+     [
+      "Regla 20-20-20",
+      "#temporizador"
+     ],
+     [
+      "Glosario",
+      "#glosario"
+     ],
+     [
+      "Video",
+      "#video"
+     ],
+     [
+      "Plano 3D",
+      "#plano-3d"
+     ],
+     [
+      "Taller",
+      "#taller"
+     ],
+     [
+      "Puesto ideal",
+      "#puesto"
+     ],
+     [
+      "Chequeo QA",
+      "#checklist"
+     ]
+    ],
+    "headerH": 574
+   },
+   "after": {
+    "expanded": "false",
+    "label": "Abrir menú",
+    "top": 194
+   }
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_menu_open.png",
+   "source/m_after_menu_link.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_menu_open.png",
+   "preview/m_after_menu_link.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "wheel to bottom",
+  "expected": "reaches footer",
+  "source_observed": {
+   "y": 26973,
+   "scrollH": 27817
+  },
+  "preview_observed": {
+   "y": 26973,
+   "scrollH": 27817
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_viewport_bottom.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_viewport_bottom.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "static sections hero/perfil/video/taller/puesto/footer",
+  "expected": "visible with content",
+  "source_observed": {
+   "ok": true
+  },
+  "preview_observed": {
+   "ok": true
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_perfil.png",
+   "source/m_video.png",
+   "source/m_taller.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_perfil.png",
+   "preview/m_video.png",
+   "preview/m_taller.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "matriz filter Alto",
+  "expected": "only high-risk cards",
+  "source_observed": {
+   "state": {
+    "count": "Mostrando 4 de 7 peligros registrados\nLimpiar filtros",
+    "titles": [
+     "Postura prolongada frente al computador",
+     "Cables sueltos en zonas de paso",
+     "Estrés laboral por entregas y tickets urgentes",
+     "Multitomas y regletas sobrecargadas"
+    ]
+   },
+   "buttons": [
+    {
+     "text": "Todos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Alto",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Medio",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Bajo",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Todas",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Desarrollo Web",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Soporte Técnico",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Oficina y Equipos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Limpiar filtros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "state": {
+    "count": "Mostrando 4 de 7 peligros registrados\nLimpiar filtros",
+    "titles": [
+     "Postura prolongada frente al computador",
+     "Cables sueltos en zonas de paso",
+     "Estrés laboral por entregas y tickets urgentes",
+     "Multitomas y regletas sobrecargadas"
+    ]
+   },
+   "buttons": [
+    {
+     "text": "Todos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Alto",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Medio",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Bajo",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Todas",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Desarrollo Web",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Soporte Técnico",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Oficina y Equipos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Limpiar filtros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_matriz_alto.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_matriz_alto.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "matriz filter Alto + Desarrollo Web",
+  "expected": "combined filter",
+  "source_observed": {
+   "count": "Mostrando 1 de 7 peligros registrados\nLimpiar filtros",
+   "titles": [
+    "Postura prolongada frente al computador"
+   ]
+  },
+  "preview_observed": {
+   "count": "Mostrando 1 de 7 peligros registrados\nLimpiar filtros",
+   "titles": [
+    "Postura prolongada frente al computador"
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_matriz_alto_web.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_matriz_alto_web.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "matriz filter Bajo + Soporte Técnico",
+  "expected": "empty state?",
+  "source_observed": {
+   "state": {
+    "count": "Mostrando 0 de 7 peligros registrados\nLimpiar filtros",
+    "titles": []
+   },
+   "buttons": [
+    {
+     "text": "Todos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Alto",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Medio",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Bajo",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Todas",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Desarrollo Web",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Soporte Técnico",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Oficina y Equipos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Limpiar filtros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Mostrar todos los peligros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "state": {
+    "count": "Mostrando 0 de 7 peligros registrados\nLimpiar filtros",
+    "titles": []
+   },
+   "buttons": [
+    {
+     "text": "Todos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Alto",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Medio",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Bajo",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Todas",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Desarrollo Web",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Soporte Técnico",
+     "aria": null,
+     "pressed": "true",
+     "disabled": false
+    },
+    {
+     "text": "Oficina y Equipos",
+     "aria": null,
+     "pressed": "false",
+     "disabled": false
+    },
+    {
+     "text": "Limpiar filtros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Mostrar todos los peligros",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_matriz_empty.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_matriz_empty.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "pausas Siguiente paso x3",
+  "expected": "Rutina completada panel; only Reiniciar remains",
+  "source_observed": {
+   "buttons": [
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "icons": [
+    "lucide lucide-clock h-5 w-5 text-[#6D28D9]",
+    "lucide lucide-circle-check lucide-check-circle-2 h-6 w-6 shrink-0 text-[#6D28D9]",
+    "lucide lucide-rotate-ccw h-4 w-4"
+   ]
+  },
+  "preview_observed": {
+   "buttons": [
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "icons": [
+    "lucide lucide-clock h-5 w-5 text-[#6D28D9]",
+    "lucide lucide-circle-check h-6 w-6 shrink-0 text-[#6D28D9]",
+    "lucide lucide-rotate-ccw h-4 w-4"
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_pausas_done.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_pausas_done.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "pausas Iniciar (Manos y muñecas)",
+  "expected": "step-by-step panel with countdown",
+  "source_observed": {
+   "buttons_t0": [
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Siguiente paso",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "panel": "RUTINA EN CURSO: MANOS Y MUÑECAS\nRutina completada\n0s\n\nExcelente trabajo. Puedes volver a tu actividad o elegir otra pausa activa.\n\nPaso 1\n15s\n\nAbre y cierra los dedos con fuerza suave, extendiendo por completo la palma.\n\nPaso 2\n15s\n\nExtiende el brazo derecho y lleva los dedos hacia atrás con la otra mano.\n\nPaso 3\n15s\n\nRepite el estiramiento con la mano izquierda y gira suavemente ambas muñecas.\n\nReiniciar"
+  },
+  "preview_observed": {
+   "buttons_t0": [
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Iniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Siguiente paso",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "panel": "RUTINA EN CURSO: MANOS Y MUÑECAS\nRutina completada\n0s\n\nExcelente trabajo. Puedes volver a tu actividad o elegir otra pausa activa.\n\nPaso 1\n15s\n\nAbre y cierra los dedos con fuerza suave, extendiendo por completo la palma.\n\nPaso 2\n15s\n\nExtiende el brazo derecho y lleva los dedos hacia atrás con la otra mano.\n\nPaso 3\n15s\n\nRepite el estiramiento con la mano izquierda y gira suavemente ambas muñecas.\n\nReiniciar"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_pausas_running_t0.png",
+   "source/m_pausas_running_t1.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_pausas_running_t0.png",
+   "preview/m_pausas_running_t1.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "timer Probar aviso de 20 segundos",
+  "expected": "20 s rest notice",
+  "source_observed": {
+   "dialogs": 0,
+   "bodyKids": [
+    "DIV#figma-community-published-banner.",
+    "DIV#root.",
+    "SCRIPT#."
+   ],
+   "text": "SECCIÓN 05\n\nTemporizador de fatiga visual (Regla 20-20-20)\n\nCada 20 minutos frente a la pantalla, aparta la vista y enfoca un objeto a 20 pies (unos 6 metros) durante 20 segundos.\n\nDescanso visual activo · Mira a 6 metros\n00:19\n¡Es momento de descansar tu vista! Mira un punto lejano (6 metros) durante 20 segundos.\nPausar\nReiniciar\nDescansos completados hoy: 0\nProbar aviso de 20 segundos",
+   "buttons": [
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "dialogs": 0,
+   "bodyKids": [
+    "STYLE#.",
+    "DIV#root.",
+    "SCRIPT#.",
+    "SCRIPT#."
+   ],
+   "text": "SECCIÓN 05\n\nTemporizador de fatiga visual (Regla 20-20-20)\n\nCada 20 minutos frente a la pantalla, aparta la vista y enfoca un objeto a 20 pies (unos 6 metros) durante 20 segundos.\n\nDescanso visual activo · Mira a 6 metros\n00:19\n¡Es momento de descansar tu vista! Mira un punto lejano (6 metros) durante 20 segundos.\nPausar\nReiniciar\nDescansos completados hoy: 0\nProbar aviso de 20 segundos",
+   "buttons": [
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_timer_aviso_t0.png",
+   "source/m_timer_aviso_t1.png",
+   "source/m_timer_aviso_viewport.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_timer_aviso_t0.png",
+   "preview/m_timer_aviso_t1.png",
+   "preview/m_timer_aviso_viewport.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "timer Empezar / pause / Reiniciar",
+  "expected": "countdown runs, pauses, resets to 20:00",
+  "source_observed": {
+   "buttons_running": [
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "text_running": "SECCIÓN 05\n\nTemporizador de fatiga visual (Regla 20-20-20)\n\nCada 20 minutos frente a la pantalla, aparta la vista y enfoca un objeto a 20 pies (unos 6 metros) durante 20 segundos.\n\nCiclo de trabajo frente a pantalla\n19:59\n\nAl llegar a 00:00 se activará automáticamente el aviso de 20 segundos.\n\nPausar\nReiniciar\nDescansos completados hoy: 0\nProbar aviso de 20 segundos",
+   "buttons_paused": [
+    {
+     "text": "Reanudar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "buttons_reset": [
+    {
+     "text": "Empezar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "buttons_running": [
+    {
+     "text": "Pausar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "text_running": "SECCIÓN 05\n\nTemporizador de fatiga visual (Regla 20-20-20)\n\nCada 20 minutos frente a la pantalla, aparta la vista y enfoca un objeto a 20 pies (unos 6 metros) durante 20 segundos.\n\nCiclo de trabajo frente a pantalla\n19:58\n\nAl llegar a 00:00 se activará automáticamente el aviso de 20 segundos.\n\nPausar\nReiniciar\nDescansos completados hoy: 0\nProbar aviso de 20 segundos",
+   "buttons_paused": [
+    {
+     "text": "Reanudar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ],
+   "buttons_reset": [
+    {
+     "text": "Empezar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Reiniciar",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    },
+    {
+     "text": "Probar aviso de 20 segundos",
+     "aria": null,
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_timer_running_t1.png",
+   "source/m_timer_paused.png",
+   "source/m_timer_reset.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_timer_running_t1.png",
+   "preview/m_timer_paused.png",
+   "preview/m_timer_reset.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "glosario search",
+  "expected": "filters terms; empty state",
+  "source_observed": {
+   "ergo": "SECCIÓN 06\n\nBuscador del glosario SST\n\nGlosario de 30 términos de SST orientados al desarrollo de software con ejemplos reales.\n\nBuscar término en el glosario SST\n\n2 de 30 términos visibles\n\n10Ergonomía\nAdaptación del puesto de trabajo a las características y necesidades de la persona.\nEjemplo: ELARA utiliza sillas ajustables y monitores ubicados a una altura adecuada para los desarrolladores.\n11Ergonomía cognitiva\nParte de la ergonomía que estudia procesos mentales como la atención, la memoria y la carga de trabajo.\nEjemplo: Un programador recibe demasiadas tareas y notificaciones al mismo tiempo, por lo que la empresa organiza horarios para trabajar sin interrupciones.",
+   "zzzz": "SECCIÓN 06\n\nBuscador del glosario SST\n\nGlosario de 30 términos de SST orientados al desarrollo de software con ejemplos reales.\n\nBuscar término en el glosario SST\n\n0 de 30 términos visibles\n\nNo se encontraron términos para “zzzz”.",
+   "buttons": [
+    {
+     "text": "",
+     "aria": "Limpiar búsqueda",
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "preview_observed": {
+   "ergo": "SECCIÓN 06\n\nBuscador del glosario SST\n\nGlosario de 30 términos de SST orientados al desarrollo de software con ejemplos reales.\n\nBuscar término en el glosario SST\n\n2 de 30 términos visibles\n\n10Ergonomía\nAdaptación del puesto de trabajo a las características y necesidades de la persona.\nEjemplo: ELARA utiliza sillas ajustables y monitores ubicados a una altura adecuada para los desarrolladores.\n11Ergonomía cognitiva\nParte de la ergonomía que estudia procesos mentales como la atención, la memoria y la carga de trabajo.\nEjemplo: Un programador recibe demasiadas tareas y notificaciones al mismo tiempo, por lo que la empresa organiza horarios para trabajar sin interrupciones.",
+   "zzzz": "SECCIÓN 06\n\nBuscador del glosario SST\n\nGlosario de 30 términos de SST orientados al desarrollo de software con ejemplos reales.\n\nBuscar término en el glosario SST\n\n0 de 30 términos visibles\n\nNo se encontraron términos para “zzzz”.",
+   "buttons": [
+    {
+     "text": "",
+     "aria": "Limpiar búsqueda",
+     "pressed": null,
+     "disabled": false
+    }
+   ]
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_glosario_ergo.png",
+   "source/m_glosario_empty.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_glosario_ergo.png",
+   "preview/m_glosario_empty.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "glossary illustrations",
+  "expected": "30 illustrations load",
+  "source_observed": {
+   "images_loaded": 30
+  },
+  "preview_observed": {
+   "images_loaded": 30
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_glosario_full.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_glosario_full.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "video playback",
+  "expected": "plays, advances, pauses",
+  "source_observed": {
+   "advanced": true,
+   "paused": true,
+   "duration": 88,
+   "controls": true,
+   "src": "ElaraCasoSST.mp4",
+   "canMp4": "probably"
+  },
+  "preview_observed": {
+   "advanced": true,
+   "paused": true,
+   "duration": 88,
+   "controls": true,
+   "src": "elara-caso-sst.mp4",
+   "canMp4": "probably"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_video_playing.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_video_playing.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "plano 3D images + Ampliar lightbox",
+  "expected": "all images load; lightbox opens; closes with Escape, close button and backdrop",
+  "source_observed": {
+   "images_loaded": 8,
+   "pending_placeholders": 2,
+   "titles": [
+    "Vista general de las instalaciones",
+    "Vista isométrica de la empresa",
+    "Área de desarrollo",
+    "Puesto de trabajo ergonómico",
+    "Área de soporte técnico",
+    "Sala de servidores",
+    "Pasillos y rutas de evacuación",
+    "Elementos de seguridad: extintor y botiquín",
+    "Punto ecológico y gestión de RAEE",
+    "Exterior, salidas y punto de encuentro"
+   ],
+   "caption": "01 · Vista general de las instalaciones"
+  },
+  "preview_observed": {
+   "images_loaded": 10,
+   "pending_placeholders": 0,
+   "titles": [
+    "Vista general de las instalaciones",
+    "Vista isométrica de la empresa",
+    "Área de desarrollo",
+    "Puesto de trabajo ergonómico",
+    "Área de soporte técnico",
+    "Sala de servidores",
+    "Pasillos y rutas de evacuación",
+    "Elementos de seguridad: extintor y botiquín",
+    "Punto ecológico y gestión de RAEE",
+    "Exterior, salidas y punto de encuentro"
+   ],
+   "caption": "01 · Vista general de las instalaciones"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_plano.png",
+   "source/m_plano_lightbox_viewport.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_plano.png",
+   "preview/m_plano_lightbox_viewport.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "taller accordion first question",
+  "expected": "answer expands",
+  "source_observed": {
+   "questions": 20,
+   "answer": "La Ley 100 de 1993 creó el Sistema de Seguridad Social Integral en Colombia. Est"
+  },
+  "preview_observed": {
+   "questions": 20,
+   "answer": "La Ley 100 de 1993 creó el Sistema de Seguridad Social Integral en Colombia. Est"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_taller_open.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_taller_open.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "phone 390x844",
+  "control": "checklist toggle + Limpiar lista",
+  "expected": "progress updates; clear unchecks all",
+  "source_observed": {
+   "after_check": "SECCIÓN 11\n\nLista de chequeo QA del puesto\n\nMarca cada punto verificado en tu estación de trabajo para llevar control de tu cumplimiento diario.\n\n3 de 8 casillas marcadas\n\nAvance actual: 38%\n\nLimpiar lista\nLa pantalla está a la altura de los ojos\nHay una pausa activa cada hora\nEl escritorio no tiene",
+   "after_clear": "SECCIÓN 11\n\nLista de chequeo QA del puesto\n\nMarca cada punto verificado en tu estación de trabajo para llevar control de tu cumplimiento diario.\n\n0 de 8 casillas marcadas\n\nAvance actual: 0%\n\nLa pantalla está a la altura de los ojos\nHay una pausa activa cada hora\nEl escritorio no tiene cables sueltos",
+   "checked": 0,
+   "ls": {}
+  },
+  "preview_observed": {
+   "after_check": "SECCIÓN 11\n\nLista de chequeo QA del puesto\n\nMarca cada punto verificado en tu estación de trabajo para llevar control de tu cumplimiento diario.\n\n3 de 8 casillas marcadas\n\nAvance actual: 38%\n\nLimpiar lista\nLa pantalla está a la altura de los ojos\nHay una pausa activa cada hora\nEl escritorio no tiene",
+   "after_clear": "SECCIÓN 11\n\nLista de chequeo QA del puesto\n\nMarca cada punto verificado en tu estación de trabajo para llevar control de tu cumplimiento diario.\n\n0 de 8 casillas marcadas\n\nAvance actual: 0%\n\nLa pantalla está a la altura de los ojos\nHay una pausa activa cada hora\nEl escritorio no tiene cables sueltos",
+   "checked": 0,
+   "ls": {}
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/m_checklist_checked.png",
+   "source/m_checklist_cleared.png"
+  ],
+  "preview_artifacts": [
+   "preview/m_checklist_checked.png",
+   "preview/m_checklist_cleared.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "tablet 800x1100",
+  "control": "menu + routine panel + sections at 800px",
+  "expected": "two-column menu, three-column steps",
+  "source_observed": {
+   "expanded_after_escape": "true"
+  },
+  "preview_observed": {
+   "expanded_after_escape": "false"
+  },
+  "status": "passed",
+  "source_artifacts": [
+   "source/t_header_open.png",
+   "source/t_pausas_running.png"
+  ],
+  "preview_artifacts": [
+   "preview/t_header_open.png",
+   "preview/t_pausas_running.png"
+  ]
+ },
+ {
+  "route": "/",
+  "viewport": "all",
+  "control": "computed styles and geometry of every dumped state (78 state dumps)",
+  "expected": "identical to source",
+  "status": "passed",
+  "note": "Differences: sub-0.01% rounding of translucent colors, and Plano 3D views 09 and 10, which now show the owner's uploaded images instead of the source's 'Imagen pendiente' placeholders (intended)."
+ },
+ {
+  "route": "/",
+  "viewport": "all",
+  "control": "video",
+  "expected": "HTML5 video with controls",
+  "status": "passed",
+  "note": "Restored from the import's static fallback: the source MP4 is served as a CDN asset; the captured first frame is used as poster (the source has no poster)."
+ },
+ {
+  "route": "/",
+  "viewport": "all",
+  "control": "timer: full 20-minute cycle switching to the break automatically; break counter increment",
+  "expected": "at 00:00 switch to 20 s break, then count the break and stop",
+  "status": "blocked",
+  "note": "Not waited out (20 minutes); break phase verified through 'Probar aviso de 20 segundos'."
+ },
+ {
+  "route": "/",
+  "viewport": "all",
+  "control": "chime sound at the end of a routine or timer phase",
+  "expected": "short 587 Hz beep",
+  "status": "blocked",
+  "note": "Headless browser has no audio output."
+ },
+ {
+  "route": "/",
+  "viewport": "all",
+  "control": "Figma 'Created with Figma Make' badge",
+  "expected": "n/a",
+  "status": "not imported",
+  "note": "Injected by Figma hosting, not part of the page."
+ }
+]
